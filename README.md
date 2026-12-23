@@ -6,11 +6,11 @@ An Expense Traker is a web application used to record and manage daily income an
 2.Payal Ananda Pilane
 3.Saniya Pandurang Kudale
 
-##Tool Used
--GitHub
--Agile Board
--Markdown
+# Tool Used
+1. GitHub
+2. Agile Board
+3. Markdown
 
-##Branching Strategy
--main:stable code
--feature branches:individual features
+# Branching Strategy
+1. main:stable code
+2. feature branches:individual features
